@@ -5,7 +5,7 @@ agen AI yang bekerja sendiri, pipeline konten yang jalan tiap hari, dan
 website yang menghasilkan booking dan penjualan — bukan sekadar brosur online.
 
 **Butuh sistem seperti ini untuk channel atau bisnismu?**
-Chat WhatsApp [+62 851-1783-4404](https://wa.me/6285117834404) atau DM Threads [@bungrahman.ok](https://www.threads.com/@bungrahman.ok)
+Chat [WhatsApp](https://wa.me/6285117834404) atau DM Threads [@bungrahman.ok](https://www.threads.com/@bungrahman.ok)
 — ceritakan kebutuhanmu, saya balas dengan rencana dan estimasi biaya.
 Konsultasi awal gratis.
 
