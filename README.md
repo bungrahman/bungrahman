@@ -41,6 +41,7 @@ dulu, estimasi saya kirim sebelum ada komitmen apa pun.
 - 🎬 [muse-video-skills](https://github.com/bungrahman/muse-video-skills) — 16 skill produksi video vertikal end-to-end untuk Muse (Roblox 3D, stickman, motion graphics, ASMR, diorama, dll). 79+ stars, 17 forks, dipakai kreator lain.
 - 💬 [Muse Talk](https://muse-talk.cikadu.com) — aplikasi chat untuk mengelola banyak akun Muse dalam satu tempat, Windows & Android. Produk berbayar, sudah ada pembeli dan dipakai harian.
 - 🌿 [Hobiis](https://hobiis.vercel.app) — website Rumah Sehat Hobiis: profil klinik, konsultasi AI, dan booking online dalam satu halaman. [Kode](https://github.com/bungrahman/hobiis)
+- 🚗 Demo website rental mobil Batam — katalog unit, harga, dan booking via WhatsApp, siap disesuaikan untuk bisnis rental kamu: [versi 1](https://rental-mobil-batam.vercel.app) · [versi 2](https://rental-mobil-batam-v2.vercel.app) · [versi 3](https://rental-mobil-batam-v3.vercel.app)
 - 🏢 [virtual-office-3d](https://github.com/bungrahman/virtual-office-3d) — kantor virtual 3D, 7 karyawan AI dengan memori dan workflow produksi konten berjenjang approval.
 - 🧊 [muse-blender-bridge](https://github.com/bungrahman/muse-blender-bridge) — kendalikan Blender di komputer sendiri lewat agen AI, aman lewat Tailscale.
 - 🪁 [layangan-simulator](https://layangan-simulator.vercel.app) — game simulator layangan di browser. [Kode](https://github.com/bungrahman/layangan-simulator)
