@@ -1,31 +1,49 @@
-# BungRahman — AI Builder, AI Prompt Engineer & Web Developer 🇮🇩
+# BungRahman — AI Builder & Web Developer 🇮🇩
 
-Saya membangun produk AI dan web untuk kreator dan UMKM Indonesia: agen AI yang bekerja sendiri, otomasi konten, dan website yang menghasilkan penjualan.
+Saya membangun sistem AI dan website untuk kreator dan UMKM Indonesia:
+agen AI yang bekerja sendiri, pipeline konten yang jalan tiap hari, dan
+website yang menghasilkan booking dan penjualan — bukan sekadar brosur online.
 
-Keahlian inti saya adalah **AI prompt engineering untuk agen**: merancang instruksi, workflow, dan sistem kerja yang membuat agen AI menghasilkan output produksi nyata — bukan sekadar chat, tapi skill, pipeline konten, dan tools yang jalan sendiri.
+**Butuh sistem seperti ini untuk channel atau bisnismu?**
+Chat WhatsApp [+62 851-1783-4404](https://wa.me/6285117834404) atau DM Threads [@bungrahman.ok](https://www.threads.com/@bungrahman.ok)
+— ceritakan kebutuhanmu, saya balas dengan rencana dan estimasi biaya.
+Konsultasi awal gratis.
 
-**Butuh sistem seperti ini untuk channel atau brand kamu?** DM saya di Threads [@bungrahman.ok](https://www.threads.com/@bungrahman.ok) — ceritakan kebutuhanmu, saya balas dengan rencana dan estimasi.
+*Open for projects: AI agent systems, content automation, and web builds
+for creators and small businesses.*
 
-*Open for projects: AI prompt engineering, AI content systems, automation, and web builds for creators and small businesses.*
+## Paket jasa
 
-## Jasa
+### 1. Website UMKM yang menghasilkan penjualan
+Landing page / website bisnis cepat, mobile-first, SEO lokal, tombol
+WhatsApp, formulir booking atau pemesanan. Cocok untuk rental, klinik,
+jasa, dan toko yang mau dapat order dari Google, bukan cuma dari sosmed.
+Contoh live: [Hobiis](https://hobiis.vercel.app) — website klinik dengan
+konsultasi AI dan booking online.
 
-- **AI prompt engineering & desain workflow agen** — instruksi dan sistem kerja agen AI yang konsisten menghasilkan output siap pakai
-- **Sistem konten AI** — pipeline produksi video pendek end-to-end seperti yang saya pakai sendiri
-- **Otomasi n8n** — workflow yang jalan sendiri: notifikasi, sinkronisasi data antar tools, laporan otomatis
-- **Integrasi API & webhook** — menghubungkan tools yang selama ini tidak nyambung
-- **Bot & notifikasi** — Telegram/WhatsApp bot untuk operasional dan penjualan
-- **Website kecil & landing page** — cepat, fokus konversi, siap jualan
-- **Tools internal** — aplikasi kecil untuk operasional tim
+### 2. Sistem konten AI untuk kreator
+Pipeline produksi video pendek end-to-end: riset topik, script, produksi,
+QC, sampai siap posting, dengan approval tetap di tanganmu. Sistem yang
+sama saya pakai sendiri tiap hari untuk channel dan Reels saya.
+Buktinya terbuka: [muse-video-skills](https://github.com/bungrahman/muse-video-skills)
+— 16 skill produksi video vertikal, 79+ stars, 17 forks.
 
-## Proyek unggulan
+### 3. Otomasi & agen AI untuk operasional
+Workflow n8n, bot Telegram/WhatsApp, integrasi API & webhook, dan agen AI
+dengan instruksi kerja yang konsisten menghasilkan output siap pakai:
+notifikasi order, laporan otomatis, sinkronisasi data antar tools.
 
-- 🎬 [muse-video-skills](https://github.com/bungrahman/muse-video-skills) — 16 skill produksi video vertikal end-to-end untuk Muse, lagi trending di daftar agent skills
-- 🏢 [virtual-office-3d](https://github.com/bungrahman/virtual-office-3d) — kantor virtual 3D, 7 karyawan AI dengan memori dan workflow produksi konten
-- 🧊 [muse-blender-bridge](https://github.com/bungrahman/muse-blender-bridge) — kendalikan Blender di komputer sendiri lewat agen AI
-- 🏝️ [batam-tiny-planet-bmx](https://github.com/bungrahman/batam-tiny-planet-bmx) — game BMX tiny-planet bertema Batam · [main langsung](https://batam-tiny-planet-bmx.vercel.app)
-- 🪁 [layangan-simulator](https://github.com/bungrahman/layangan-simulator) — simulator layangan · [coba langsung](https://layangan-simulator.vercel.app)
-- 🌿 [hobiis](https://github.com/bungrahman/hobiis) — [lihat langsung](https://hobiis.vercel.app)
+Biaya menyesuaikan kebutuhan dan scope pekerjaan. Ceritakan kebutuhanmu
+dulu, estimasi saya kirim sebelum ada komitmen apa pun.
+
+## Bukti kerja
+
+- 🎬 [muse-video-skills](https://github.com/bungrahman/muse-video-skills) — 16 skill produksi video vertikal end-to-end untuk Muse (Roblox 3D, stickman, motion graphics, ASMR, diorama, dll). 79+ stars, 17 forks, dipakai kreator lain.
+- 💬 [Muse Talk](https://muse-talk.cikadu.com) — aplikasi chat untuk mengelola banyak akun Muse dalam satu tempat, Windows & Android. Produk berbayar, sudah ada pembeli dan dipakai harian.
+- 🌿 [Hobiis](https://hobiis.vercel.app) — website Rumah Sehat Hobiis: profil klinik, konsultasi AI, dan booking online dalam satu halaman. [Kode](https://github.com/bungrahman/hobiis)
+- 🏢 [virtual-office-3d](https://github.com/bungrahman/virtual-office-3d) — kantor virtual 3D, 7 karyawan AI dengan memori dan workflow produksi konten berjenjang approval.
+- 🧊 [muse-blender-bridge](https://github.com/bungrahman/muse-blender-bridge) — kendalikan Blender di komputer sendiri lewat agen AI, aman lewat Tailscale.
+- 🪁 [layangan-simulator](https://layangan-simulator.vercel.app) — game simulator layangan di browser. [Kode](https://github.com/bungrahman/layangan-simulator)
 
 ## Stack
 
